@@ -1,0 +1,2011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 1 Vocabulary - Complete Guide | Get the Message</title>
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2c3e50;
+            --accent-color: #e74c3c;
+            --success-color: #27ae60;
+            --light-color: #fef9e7; /* تغيير إلى أصفر فاتح */
+            --dark-color: #2c3e50;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+            --yellow-light: #fef9e7; /* لون أصفر فاتح */
+            --yellow-medium: #fcf3cf; /* لون أصفر متوسط */
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #fef9e7 0%, #fcf3cf 100%); /* خلفية صفراء فاتحة */
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.1" d="M0,224L48,218.7C96,213,192,203,288,186.7C384,171,480,149,576,154.7C672,160,768,192,864,192C960,192,1056,160,1152,144C1248,128,1344,128,1392,128L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+            background-size: cover;
+        }
+        
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            position: relative;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        header .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            position: relative;
+        }
+        
+        .unit-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+            position: relative;
+        }
+        
+        .info-badge {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 10px 25px;
+            border-radius: 30px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        /* Navigation */
+        .main-nav {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 20px;
+            z-index: 100;
+        }
+        
+        .nav-btn {
+            padding: 12px 25px;
+            background: var(--light-color); /* استخدام اللون الأصفر الفاتح */
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--dark-color);
+        }
+        
+        .nav-btn:hover {
+            background: var(--primary-color);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(52, 152, 219, 0.3);
+        }
+        
+        .nav-btn.active {
+            background: var(--primary-color);
+            color: white;
+            box-shadow: 0 4px 8px rgba(52, 152, 219, 0.4);
+        }
+        
+        /* Main Content */
+        .content-section {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .content-section.active {
+            display: block;
+        }
+        
+        .section-header {
+            color: var(--secondary-color);
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            font-size: 2.2rem;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        /* Vocabulary Grid */
+        .vocabulary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        
+        .vocab-item {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-left: 5px solid var(--primary-color);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .vocab-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .vocab-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+        }
+        
+        .english-word {
+            color: var(--secondary-color);
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .word-type {
+            display: inline-block;
+            background: var(--light-color);
+            color: var(--primary-color);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .arabic-meaning {
+            color: var(--secondary-color);
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin: 15px 0;
+            padding: 10px;
+            background: rgba(52, 152, 219, 0.1);
+            border-radius: 8px;
+            text-align: right;
+            direction: rtl;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .definition {
+            color: #555;
+            margin: 15px 0;
+            line-height: 1.8;
+        }
+        
+        .example {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            border-left: 3px solid var(--success-color);
+        }
+        
+        .example strong {
+            color: var(--success-color);
+        }
+        
+        /* Question Types */
+        .question-types {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .question-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+        }
+        
+        .question-title {
+            color: var(--secondary-color);
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--light-color);
+        }
+        
+        /* Multiple Choice Questions */
+        .mcq-question {
+            margin: 20px 0;
+        }
+        
+        .mcq-options {
+            margin: 15px 0;
+        }
+        
+        .mcq-option {
+            padding: 15px;
+            margin: 10px 0;
+            background: #f8f9fa;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+        
+        .mcq-option:hover {
+            background: #e9ecef;
+            border-color: var(--primary-color);
+        }
+        
+        .mcq-option.selected {
+            background: #d4edda;
+            border-color: var(--success-color);
+        }
+        
+        .mcq-option.wrong {
+            background: #f8d7da;
+            border-color: var(--accent-color);
+        }
+        
+        /* Fill in the Blanks */
+        .fill-blank-question {
+            margin: 20px 0;
+            line-height: 2;
+        }
+        
+        .blank-input {
+            padding: 8px 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            margin: 0 10px;
+            min-width: 200px;
+            transition: var(--transition);
+        }
+        
+        .blank-input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+        }
+        
+        /* Matching Questions */
+        .matching-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .matching-column {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .matching-item {
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            cursor: move;
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+        
+        .matching-item.dragging {
+            opacity: 0.5;
+        }
+        
+        .matching-item.matched {
+            background: #d4edda;
+            border-color: var(--success-color);
+        }
+        
+        /* True/False Questions */
+        .tf-question {
+            margin: 20px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .tf-options {
+            display: flex;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        
+        .tf-option {
+            padding: 12px 30px;
+            background: white;
+            border: 2px solid #ddd;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 600;
+        }
+        
+        .tf-option:hover {
+            background: #e9ecef;
+        }
+        
+        .tf-option.selected-true {
+            background: #d4edda;
+            border-color: var(--success-color);
+            color: var(--success-color);
+        }
+        
+        .tf-option.selected-false {
+            background: #f8d7da;
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+        
+        /* Buttons */
+        .action-btn {
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin: 20px 10px 20px 0;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .action-btn:hover {
+            background: #2980b9;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(52, 152, 219, 0.3);
+        }
+        
+        .check-btn {
+            background: var(--success-color);
+        }
+        
+        .check-btn:hover {
+            background: #219653;
+        }
+        
+        .reset-btn {
+            background: var(--accent-color);
+        }
+        
+        .reset-btn:hover {
+            background: #c0392b;
+        }
+        
+        /* Results */
+        .results-container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: var(--shadow);
+            display: none;
+        }
+        
+        .score-display {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .score-circle {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: conic-gradient(var(--success-color) 0% var(--score-percent, 0%), #f0f0f0 var(--score-percent, 0%) 100%);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--secondary-color);
+        }
+        
+        /* Vocabulary Categories */
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        
+        .category-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .category-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+        
+        .category-title {
+            font-size: 1.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+        }
+        
+        .category-count {
+            color: var(--accent-color);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+        
+        /* Review Cards - المعدلة */
+        .review-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+        
+        .review-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            height: 280px;
+            transition: transform 0.3s ease;
+        }
+        
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .review-card.flipped .card-front {
+            transform: rotateY(180deg);
+            opacity: 0;
+            pointer-events: none;
+        }
+        
+        .review-card.flipped .card-back {
+            transform: rotateY(0);
+            opacity: 1;
+            pointer-events: all;
+        }
+        
+        .card-front, .card-back {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 25px;
+            backface-visibility: hidden;
+            transition: transform 0.6s, opacity 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .card-front {
+            background: white;
+            color: #333;
+            opacity: 1;
+            transform: rotateY(0);
+        }
+        
+        .card-back {
+            background: linear-gradient(135deg, var(--primary-color), #2980b9);
+            color: white;
+            border-radius: 15px;
+            transform: rotateY(180deg);
+            opacity: 0;
+        }
+        
+        .flip-icon {
+            position: absolute;
+            bottom: 15px;
+            right: 15px;
+            background: rgba(52, 152, 219, 0.1);
+            border: none;
+            color: var(--primary-color);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+        
+        .card-back .flip-icon {
+            color: white;
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        /* تعليمات للبطاقات */
+        .instructions {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background: rgba(52, 152, 219, 0.1);
+            border-radius: 10px;
+            color: var(--secondary-color);
+            font-weight: 500;
+        }
+        
+        /* مؤشر التقدم للبطاقات */
+        .cards-progress {
+            text-align: center;
+            margin: 20px 0;
+            font-weight: 600;
+            color: var(--secondary-color);
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+            color: var(--secondary-color);
+            border-top: 2px solid var(--light-color);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .vocabulary-grid,
+            .question-types,
+            .category-grid,
+            .review-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .matching-container {
+                grid-template-columns: 1fr;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .main-nav {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .nav-btn {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+            }
+        }
+        
+        /* Progress Bar */
+        .progress-container {
+            width: 100%;
+            background: #f0f0f0;
+            border-radius: 10px;
+            margin: 20px 0;
+            overflow: hidden;
+        }
+        
+        .progress-bar {
+            height: 10px;
+            background: linear-gradient(to right, var(--primary-color), var(--success-color));
+            border-radius: 10px;
+            width: 0%;
+            transition: width 0.5s ease;
+        }
+        
+        /* Search Box */
+        .search-box {
+            margin: 20px 0;
+            position: relative;
+        }
+        
+        .search-input {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid #ddd;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+        
+        .search-input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+        }
+        
+        .search-icon {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary-color);
+        }
+        
+        /* Highlight found items */
+        .found {
+            animation: highlight 2s ease;
+        }
+        
+        @keyframes highlight {
+            0%, 100% { background-color: transparent; }
+            50% { background-color: #fff9c4; }
+        }
+        
+        /* تأثير عند قلب البطاقة */
+        @keyframes flipEffect {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .review-card.flipped {
+            animation: flipEffect 0.5s ease;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>Unit 1 Vocabulary Mastery</h1>
+            <div class="subtitle">Get the Message - Complete Vocabulary Guide</div>
+            <div class="unit-info">
+                <div class="info-badge"><i class="fas fa-book"></i> High Note 11th Grade</div>
+                <div class="info-badge"><i class="fas fa-user-graduate"></i> Prepared by: Mahmoud Awni</div>
+                <div class="info-badge"><i class="fas fa-phone"></i> 0799808545</div>
+            </div>
+        </header>
+        
+        <!-- Navigation -->
+        <nav class="main-nav">
+            <button class="nav-btn active" data-section="all-vocab">
+                <i class="fas fa-list"></i> All Vocabulary
+            </button>
+            <button class="nav-btn" data-section="communication">
+                <i class="fas fa-comments"></i> Communication
+            </button>
+            <button class="nav-btn" data-section="phrasal">
+                <i class="fas fa-random"></i> Phrasal Verbs
+            </button>
+            <button class="nav-btn" data-section="emotions">
+                <i class="fas fa-smile"></i> Emotions
+            </button>
+            <button class="nav-btn" data-section="questions">
+                <i class="fas fa-question-circle"></i> Questions
+            </button>
+            <button class="nav-btn" data-section="categories">
+                <i class="fas fa-folder"></i> Categories
+            </button>
+            <button class="nav-btn" data-section="review">
+                <i class="fas fa-sync-alt"></i> Review
+            </button>
+        </nav>
+        
+        <!-- Search Box -->
+        <div class="search-box">
+            <input type="text" class="search-input" id="searchInput" placeholder="Search vocabulary words...">
+            <i class="fas fa-search search-icon"></i>
+        </div>
+        
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+        
+        <!-- All Vocabulary Section -->
+        <section id="all-vocab" class="content-section active">
+            <h2 class="section-header">
+                <i class="fas fa-list"></i> Complete Vocabulary List
+            </h2>
+            
+            <div class="vocabulary-grid" id="vocabularyGrid">
+                <!-- Vocabulary items will be dynamically added here -->
+            </div>
+        </section>
+        
+        <!-- Communication Phrases Section -->
+        <section id="communication" class="content-section">
+            <h2 class="section-header">
+                <i class="fas fa-comments"></i> Communication Phrases
+            </h2>
+            
+            <div class="vocabulary-grid" id="communicationGrid">
+                <!-- Communication phrases will be dynamically added here -->
+            </div>
+        </section>
+        
+        <!-- Phrasal Verbs Section -->
+        <section id="phrasal" class="content-section">
+            <h2 class="section-header">
+                <i class="fas fa-random"></i> Phrasal Verbs
+            </h2>
+            
+            <div class="vocabulary-grid" id="phrasalGrid">
+                <!-- Phrasal verbs will be dynamically added here -->
+            </div>
+        </section>
+        
+        <!-- Emotions Section -->
+        <section id="emotions" class="content-section">
+            <h2 class="section-header">
+                <i class="fas fa-smile"></i> Emotion Adjectives
+            </h2>
+            
+            <div class="vocabulary-grid" id="emotionsGrid">
+                <!-- Emotion adjectives will be dynamically added here -->
+            </div>
+        </section>
+        
+        <!-- Questions Section -->
+        <section id="questions" class="content-section">
+            <h2 class="section-header">
+                <i class="fas fa-question-circle"></i> Vocabulary Questions
+            </h2>
+            
+            <div class="question-types">
+                <!-- Multiple Choice Questions -->
+                <div class="question-card">
+                    <h3 class="question-title">Multiple Choice Questions</h3>
+                    
+                    <div class="mcq-question">
+                        <p><strong>1. What does "stay in touch" mean?</strong></p>
+                        <div class="mcq-options">
+                            <div class="mcq-option" data-correct="false">To lose contact with someone</div>
+                            <div class="mcq-option" data-correct="true">To remain in communication</div>
+                            <div class="mcq-option" data-correct="false">To send a message once</div>
+                            <div class="mcq-option" data-correct="false">To break off communication</div>
+                        </div>
+                    </div>
+                    
+                    <div class="mcq-question">
+                        <p><strong>2. Which phrasal verb means "to understand or solve something"?</strong></p>
+                        <div class="mcq-options">
+                            <div class="mcq-option" data-correct="false">come across</div>
+                            <div class="mcq-option" data-correct="false">point out</div>
+                            <div class="mcq-option" data-correct="true">figure out</div>
+                            <div class="mcq-option" data-correct="false">wipe out</div>
+                        </div>
+                    </div>
+                    
+                    <div class="mcq-question">
+                        <p><strong>3. What is the Arabic meaning of "convey a message"?</strong></p>
+                        <div class="mcq-options">
+                            <div class="mcq-option" data-correct="false">يحمل رسالة</div>
+                            <div class="mcq-option" data-correct="true">ينقل رسالة</div>
+                            <div class="mcq-option" data-correct="false">ينشر الرسالة</div>
+                            <div class="mcq-option" data-correct="false">يسلم رسالة</div>
+                        </div>
+                    </div>
+                    
+                    <button class="action-btn check-btn" onclick="checkMCQ()">
+                        <i class="fas fa-check"></i> Check Answers
+                    </button>
+                    <button class="action-btn reset-btn" onclick="resetMCQ()">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+                
+                <!-- Fill in the Blanks -->
+                <div class="question-card">
+                    <h3 class="question-title">Fill in the Blanks</h3>
+                    
+                    <div class="fill-blank-question">
+                        <p>1. We should ________ with our old friends from school.</p>
+                        <input type="text" class="blank-input" data-answer="stay in touch" placeholder="Type your answer">
+                    </div>
+                    
+                    <div class="fill-blank-question">
+                        <p>2. I need to ________ this difficult math problem.</p>
+                        <input type="text" class="blank-input" data-answer="figure out" placeholder="Type your answer">
+                    </div>
+                    
+                    <div class="fill-blank-question">
+                        <p>3. Can you ________ this message to Sarah for me?</p>
+                        <input type="text" class="blank-input" data-answer="pass on" placeholder="Type your answer">
+                    </div>
+                    
+                    <div class="fill-blank-question">
+                        <p>4. He was ________ when he heard the bad news.</p>
+                        <input type="text" class="blank-input" data-answer="devastated" placeholder="Type your answer">
+                    </div>
+                    
+                    <button class="action-btn check-btn" onclick="checkBlanks()">
+                        <i class="fas fa-check"></i> Check Answers
+                    </button>
+                    <button class="action-btn reset-btn" onclick="resetBlanks()">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+                
+                <!-- Matching Exercise -->
+                <div class="question-card">
+                    <h3 class="question-title">Matching Exercise</h3>
+                    <p>Match the English words with their Arabic meanings:</p>
+                    
+                    <div class="matching-container">
+                        <div class="matching-column" id="englishColumn">
+                            <div class="matching-item" data-match="1">stay in touch</div>
+                            <div class="matching-item" data-match="2">figure out</div>
+                            <div class="matching-item" data-match="3">livid</div>
+                            <div class="matching-item" data-match="4">come across</div>
+                        </div>
+                        
+                        <div class="matching-column" id="arabicColumn">
+                            <div class="matching-item" data-match="2">يفهم/يحل</div>
+                            <div class="matching-item" data-match="1">يبقى على تواصل</div>
+                            <div class="matching-item" data-match="4">يصادف</div>
+                            <div class="matching-item" data-match="3">غاضب جداً</div>
+                        </div>
+                    </div>
+                    
+                    <button class="action-btn check-btn" onclick="checkMatching()">
+                        <i class="fas fa-check"></i> Check Matching
+                    </button>
+                    <button class="action-btn reset-btn" onclick="resetMatching()">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+                
+                <!-- True/False Questions -->
+                <div class="question-card">
+                    <h3 class="question-title">True or False</h3>
+                    
+                    <div class="tf-question">
+                        <p>"Make contact" means to stop communicating with someone.</p>
+                        <div class="tf-options">
+                            <div class="tf-option" data-correct="false">True</div>
+                            <div class="tf-option" data-correct="true">False</div>
+                        </div>
+                    </div>
+                    
+                    <div class="tf-question">
+                        <p>"Ecstatic" is a stronger word for "thrilled".</p>
+                        <div class="tf-options">
+                            <div class="tf-option" data-correct="true">True</div>
+                            <div class="tf-option" data-correct="false">False</div>
+                        </div>
+                    </div>
+                    
+                    <div class="tf-question">
+                        <p>"Wipe out" means to clean something carefully.</p>
+                        <div class="tf-options">
+                            <div class="tf-option" data-correct="false">True</div>
+                            <div class="tf-option" data-correct="true">False</div>
+                        </div>
+                    </div>
+                    
+                    <button class="action-btn check-btn" onclick="checkTF()">
+                        <i class="fas fa-check"></i> Check Answers
+                    </button>
+                    <button class="action-btn reset-btn" onclick="resetTF()">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Results Container -->
+            <div class="results-container" id="resultsContainer">
+                <h3 class="question-title">Your Results</h3>
+                <div class="score-display">
+                    <div class="score-circle" id="scoreCircle">0%</div>
+                    <p>You scored <span id="scoreText">0</span> out of <span id="totalQuestions">10</span></p>
+                </div>
+                <div id="detailedResults"></div>
+            </div>
+        </section>
+        
+        <!-- Categories Section -->
+        <section id="categories" class="content-section">
+            <h2 class="section-header">
+                <i class="fas fa-folder"></i> Vocabulary Categories
+            </h2>
+            
+            <div class="category-grid">
+                <div class="category-card" onclick="showCategory('communication')">
+                    <div class="category-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="category-title">Communication Phrases</h3>
+                    <p>Phrases related to staying connected and messaging</p>
+                    <div class="category-count">12 phrases</div>
+                </div>
+                
+                <div class="category-card" onclick="showCategory('phrasal')">
+                    <div class="category-icon">
+                        <i class="fas fa-random"></i>
+                    </div>
+                    <h3 class="category-title">Phrasal Verbs</h3>
+                    <p>Verbs with prepositions that have special meanings</p>
+                    <div class="category-count">10 verbs</div>
+                </div>
+                
+                <div class="category-card" onclick="showCategory('emotions')">
+                    <div class="category-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3 class="category-title">Emotion Adjectives</h3>
+                    <p>Words to describe feelings and emotions</p>
+                    <div class="category-count">16 adjectives</div>
+                </div>
+                
+                <div class="category-card" onclick="showCategory('idioms')">
+                    <div class="category-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3 class="category-title">Idioms & Expressions</h3>
+                    <p>Common idioms used in communication</p>
+                    <div class="category-count">8 idioms</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Review Section -->
+        <section id="review" class="content-section">
+            <h2 class="section-header">
+                <i class="fas fa-sync-alt"></i> Review Flashcards
+            </h2>
+            
+            <div class="instructions">
+                <i class="fas fa-info-circle"></i> Click on any card to flip it and see the meaning. Click again to flip back.
+            </div>
+            
+            <div class="cards-progress" id="cardsProgress">
+                Flipped: <span id="flippedCount">0</span> / <span id="totalCards">0</span>
+            </div>
+            
+            <div class="review-container" id="reviewContainer">
+                <!-- Review cards will be dynamically added here -->
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <button class="action-btn" onclick="shuffleCards()">
+                    <i class="fas fa-random"></i> Shuffle Cards
+                </button>
+                <button class="action-btn reset-btn" onclick="resetAllCards()">
+                    <i class="fas fa-redo"></i> Reset All Cards
+                </button>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer>
+            <p>Unit 1 Vocabulary - Get the Message | High Note 11th Grade</p>
+            <p>Complete vocabulary guide with exercises and review materials</p>
+            <p style="margin-top: 20px; color: var(--primary-color);">
+                <i class="fas fa-graduation-cap"></i> Master your vocabulary for success!
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        // Vocabulary Data
+        const vocabularyData = {
+            communication: [
+                {
+                    english: "stay in touch",
+                    arabic: "يبقى على تواصل",
+                    definition: "To remain in communication with someone",
+                    example: "We should stay in touch after graduation.",
+                    type: "verb phrase"
+                },
+                {
+                    english: "lose touch",
+                    arabic: "يفقد التواصل",
+                    definition: "To stop being in contact with someone",
+                    example: "I lost touch with my school friends when I moved.",
+                    type: "verb phrase"
+                },
+                {
+                    english: "make contact",
+                    arabic: "يقوم بالاتصال",
+                    definition: "To establish communication with someone",
+                    example: "I need to make contact with the manager.",
+                    type: "verb phrase"
+                },
+                {
+                    english: "establish contact",
+                    arabic: "يبدأ بالتواصل",
+                    definition: "To start communication with someone",
+                    example: "We established contact with the new clients.",
+                    type: "verb phrase"
+                },
+                {
+                    english: "maintain contact",
+                    arabic: "يحافظ على التواصل",
+                    definition: "To keep in communication with someone",
+                    example: "It's important to maintain contact with colleagues.",
+                    type: "verb phrase"
+                },
+                {
+                    english: "spread the message",
+                    arabic: "ينشر الرسالة",
+                    definition: "To make a message known to many people",
+                    example: "We need to spread the message about the event.",
+                    type: "verb phrase"
+                },
+                {
+                    english: "pass on a message",
+                    arabic: "ينقل رسالة لشخص",
+                    definition: "To give a message to someone else",
+                    example: "Can you pass on this message to Sarah?",
+                    type: "verb phrase"
+                },
+                {
+                    english: "deliver a message",
+                    arabic: "يسلم رسالة",
+                    definition: "To take a message to someone",
+                    example: "The courier will deliver the message today.",
+                    type: "verb phrase"
+                },
+                {
+                    english: "convey a message",
+                    arabic: "ينقل رسالة",
+                    definition: "To communicate an idea or feeling",
+                    example: "She conveyed her message clearly.",
+                    type: "verb phrase"
+                },
+                {
+                    english: "carry a message",
+                    arabic: "يحمل رسالة",
+                    definition: "To transport a message from one place to another",
+                    example: "Pigeons carried messages in ancient times.",
+                    type: "verb phrase"
+                },
+                {
+                    english: "get in touch",
+                    arabic: "يتواصل مع",
+                    definition: "To contact someone",
+                    example: "I'll get in touch with you next week.",
+                    type: "verb phrase"
+                },
+                {
+                    english: "keep in touch",
+                    arabic: "يحافظ على الاتصال",
+                    definition: "To continue communicating with someone",
+                    example: "Let's keep in touch after you move.",
+                    type: "verb phrase"
+                }
+            ],
+            
+            phrasal: [
+                {
+                    english: "figure out",
+                    arabic: "يفهم/يحل",
+                    definition: "To solve or understand something",
+                    example: "I need to figure out this math problem.",
+                    type: "phrasal verb"
+                },
+                {
+                    english: "get across",
+                    arabic: "يعبر عن فكرة",
+                    definition: "To successfully communicate a message",
+                    example: "He couldn't get his message across.",
+                    type: "phrasal verb"
+                },
+                {
+                    english: "come across",
+                    arabic: "يصادف",
+                    definition: "To meet or find by chance",
+                    example: "I came across an old photo yesterday.",
+                    type: "phrasal verb"
+                },
+                {
+                    english: "point out",
+                    arabic: "يشير إلى",
+                    definition: "To tell someone something they don't know",
+                    example: "The teacher pointed out my mistake.",
+                    type: "phrasal verb"
+                },
+                {
+                    english: "wipe out",
+                    arabic: "يدمر/يمحو",
+                    definition: "To destroy completely",
+                    example: "The disease wiped out the population.",
+                    type: "phrasal verb"
+                },
+                {
+                    english: "pick up",
+                    arabic: "يلتقط (إشارة)",
+                    definition: "To receive signals or sounds",
+                    example: "My phone can't pick up a signal here.",
+                    type: "phrasal verb"
+                },
+                {
+                    english: "take in",
+                    arabic: "يستوعب/يفهم",
+                    definition: "To understand and remember",
+                    example: "It's hard to take in all this information.",
+                    type: "phrasal verb"
+                },
+                {
+                    english: "spell out",
+                    arabic: "يوضح/يفسر",
+                    definition: "To explain very clearly",
+                    example: "Let me spell out the rules for you.",
+                    type: "phrasal verb"
+                },
+                {
+                    english: "bring about",
+                    arabic: "يسبب/يحدث",
+                    definition: "To cause something to happen",
+                    example: "The new policy will bring about changes.",
+                    type: "phrasal verb"
+                },
+                {
+                    english: "make out",
+                    arabic: "يرى بصعوبة",
+                    definition: "To see with difficulty",
+                    example: "I could barely make out the road in the fog.",
+                    type: "phrasal verb"
+                }
+            ],
+            
+            emotions: [
+                {
+                    english: "annoyed",
+                    arabic: "منزعج",
+                    definition: "Slightly angry or irritated",
+                    example: "She was annoyed by the constant noise.",
+                    type: "adjective",
+                    strong: "exasperated"
+                },
+                {
+                    english: "frightened",
+                    arabic: "خائف",
+                    definition: "Feeling fear or scared",
+                    example: "He was frightened by the loud thunder.",
+                    type: "adjective",
+                    strong: "terrified"
+                },
+                {
+                    english: "furious",
+                    arabic: "غاضب",
+                    definition: "Very angry",
+                    example: "She was furious when she saw the damage.",
+                    type: "adjective",
+                    strong: "livid"
+                },
+                {
+                    english: "surprised",
+                    arabic: "مندهش",
+                    definition: "Feeling or showing surprise",
+                    example: "I was surprised by the test results.",
+                    type: "adjective",
+                    strong: "astonished"
+                },
+                {
+                    english: "thrilled",
+                    arabic: "متحمس",
+                    definition: "Very excited and happy",
+                    example: "We were thrilled with our exam results.",
+                    type: "adjective",
+                    strong: "ecstatic"
+                },
+                {
+                    english: "nervous",
+                    arabic: "متوتر",
+                    definition: "Worried or anxious",
+                    example: "He felt nervous before the interview.",
+                    type: "adjective",
+                    strong: "tense"
+                },
+                {
+                    english: "confused",
+                    arabic: "مرتبك",
+                    definition: "Unable to think clearly",
+                    example: "The instructions left me confused.",
+                    type: "adjective",
+                    strong: "bewildered"
+                },
+                {
+                    english: "sad",
+                    arabic: "حزين",
+                    definition: "Feeling or showing sorrow",
+                    example: "She was sad when her friend moved away.",
+                    type: "adjective",
+                    strong: "devastated"
+                },
+                {
+                    english: "happy",
+                    arabic: "سعيد",
+                    definition: "Feeling or showing pleasure",
+                    example: "I'm happy to see you again.",
+                    type: "adjective",
+                    strong: "overjoyed"
+                },
+                {
+                    english: "angry",
+                    arabic: "غاضب",
+                    definition: "Feeling or showing strong annoyance",
+                    example: "He was angry about the mistake.",
+                    type: "adjective",
+                    strong: "furious"
+                },
+                {
+                    english: "excited",
+                    arabic: "متحمس",
+                    definition: "Very enthusiastic and eager",
+                    example: "The children were excited about the trip.",
+                    type: "adjective",
+                    strong: "thrilled"
+                },
+                {
+                    english: "worried",
+                    arabic: "قلق",
+                    definition: "Anxious or troubled",
+                    example: "She was worried about her exam.",
+                    type: "adjective",
+                    strong: "anxious"
+                },
+                {
+                    english: "tired",
+                    arabic: "متعب",
+                    definition: "In need of sleep or rest",
+                    example: "I'm tired after working all day.",
+                    type: "adjective",
+                    strong: "exhausted"
+                },
+                {
+                    english: "bored",
+                    arabic: "ملول",
+                    definition: "Feeling weary because of lack of interest",
+                    example: "He was bored during the long lecture.",
+                    type: "adjective",
+                    strong: "uninterested"
+                },
+                {
+                    english: "proud",
+                    arabic: "فخور",
+                    definition: "Feeling deep pleasure",
+                    example: "She was proud of her achievement.",
+                    type: "adjective",
+                    strong: "delighted"
+                },
+                {
+                    english: "disappointed",
+                    arabic: "خائب الأمل",
+                    definition: "Sad or displeased",
+                    example: "He was disappointed with the results.",
+                    type: "adjective",
+                    strong: "disheartened"
+                }
+            ],
+            
+            idioms: [
+                {
+                    english: "break the ice",
+                    arabic: "يكسر الحاجز",
+                    definition: "To make people feel more comfortable",
+                    example: "He told a joke to break the ice.",
+                    type: "idiom"
+                },
+                {
+                    english: "hit it off",
+                    arabic: "ينسجم مع شخص",
+                    definition: "To immediately like someone",
+                    example: "They hit it off right away.",
+                    type: "idiom"
+                },
+                {
+                    english: "have a laugh",
+                    arabic: "يضحك/يمزح",
+                    definition: "To laugh and enjoy yourself",
+                    example: "We always have a laugh together.",
+                    type: "idiom"
+                },
+                {
+                    english: "make small talk",
+                    arabic: "يدردش",
+                    definition: "To talk about unimportant things",
+                    example: "We made small talk about the weather.",
+                    type: "idiom"
+                },
+                {
+                    english: "pay a compliment",
+                    arabic: "يمدح",
+                    definition: "To say something nice about someone",
+                    example: "He paid her a compliment.",
+                    type: "idiom"
+                },
+                {
+                    english: "strike up a conversation",
+                    arabic: "يبدأ محادثة",
+                    definition: "To start talking to someone",
+                    example: "It's easy to strike up a conversation with him.",
+                    type: "idiom"
+                },
+                {
+                    english: "create a bond",
+                    arabic: "ينشئ رابطة",
+                    definition: "To form a close connection",
+                    example: "Working together helped us create a bond.",
+                    type: "idiom"
+                },
+                {
+                    english: "take to someone",
+                    arabic: "يستأنس بشخص",
+                    definition: "To start liking someone",
+                    example: "I immediately took to my new neighbor.",
+                    type: "idiom"
+                }
+            ]
+        };
+        
+        // متغيرات التتبع للبطاقات
+        let flippedCards = 0;
+        let totalCards = 0;
+        
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load all vocabulary
+            loadVocabulary();
+            
+            // Set up navigation
+            setupNavigation();
+            
+            // Set up search
+            setupSearch();
+            
+            // Initialize matching exercise drag and drop
+            setupMatching();
+            
+            // Calculate total words count
+            updateWordCounts();
+            
+            // Initialize review cards
+            loadReviewCards();
+            
+            // Set up events for true/false options
+            setupTrueFalse();
+            
+            // Set up events for multiple choice options
+            setupMultipleChoice();
+        });
+        
+        // Load all vocabulary items
+        function loadVocabulary() {
+            const allVocabGrid = document.getElementById('vocabularyGrid');
+            const communicationGrid = document.getElementById('communicationGrid');
+            const phrasalGrid = document.getElementById('phrasalGrid');
+            const emotionsGrid = document.getElementById('emotionsGrid');
+            
+            // Clear existing content
+            allVocabGrid.innerHTML = '';
+            communicationGrid.innerHTML = '';
+            phrasalGrid.innerHTML = '';
+            emotionsGrid.innerHTML = '';
+            
+            // Load all vocabulary into main grid
+            Object.keys(vocabularyData).forEach(category => {
+                vocabularyData[category].forEach(item => {
+                    const vocabItem = createVocabularyCard(item);
+                    allVocabGrid.appendChild(vocabItem.cloneNode(true));
+                    
+                    // Add to specific category grids
+                    if (category === 'communication') {
+                        communicationGrid.appendChild(createVocabularyCard(item));
+                    } else if (category === 'phrasal') {
+                        phrasalGrid.appendChild(createVocabularyCard(item));
+                    } else if (category === 'emotions') {
+                        emotionsGrid.appendChild(createVocabularyCard(item));
+                    }
+                });
+            });
+        }
+        
+        // Create a vocabulary card
+        function createVocabularyCard(item) {
+            const div = document.createElement('div');
+            div.className = 'vocab-item';
+            div.dataset.word = item.english.toLowerCase();
+            
+            let html = `
+                <div class="english-word">${item.english}</div>
+                <div class="word-type">${item.type}</div>
+                <div class="arabic-meaning">${item.arabic}</div>
+                <div class="definition">${item.definition}</div>
+                <div class="example">
+                    <strong>Example:</strong> ${item.example}
+                </div>
+            `;
+            
+            // Add strong synonym for emotion adjectives
+            if (item.strong) {
+                html += `
+                    <div class="definition" style="margin-top: 10px;">
+                        <strong>Stronger synonym:</strong> ${item.strong}
+                    </div>
+                `;
+            }
+            
+            div.innerHTML = html;
+            return div;
+        }
+        
+        // Set up navigation
+        function setupNavigation() {
+            document.querySelectorAll('.nav-btn').forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    document.querySelectorAll('.nav-btn').forEach(btn => {
+                        btn.classList.remove('active');
+                    });
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    // Hide all sections
+                    document.querySelectorAll('.content-section').forEach(section => {
+                        section.classList.remove('active');
+                    });
+                    
+                    // Show selected section
+                    const sectionId = this.getAttribute('data-section');
+                    document.getElementById(sectionId).classList.add('active');
+                    
+                    // Update progress bar
+                    updateProgressBar();
+                });
+            });
+        }
+        
+        // Set up search functionality
+        function setupSearch() {
+            const searchInput = document.getElementById('searchInput');
+            
+            searchInput.addEventListener('input', function() {
+                const searchTerm = this.value.toLowerCase().trim();
+                const allVocabItems = document.querySelectorAll('.vocab-item');
+                
+                if (searchTerm === '') {
+                    // Show all items if search is empty
+                    allVocabItems.forEach(item => {
+                        item.style.display = 'block';
+                        item.classList.remove('found');
+                    });
+                    return;
+                }
+                
+                // Search through vocabulary items
+                allVocabItems.forEach(item => {
+                    const word = item.dataset.word;
+                    const text = item.textContent.toLowerCase();
+                    
+                    if (text.includes(searchTerm) || word.includes(searchTerm)) {
+                        item.style.display = 'block';
+                        item.classList.add('found');
+                        
+                        // Scroll to first found item
+                        if (!window.scrolledToFirst) {
+                            item.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                            window.scrolledToFirst = true;
+                        }
+                    } else {
+                        item.style.display = 'none';
+                        item.classList.remove('found');
+                    }
+                });
+                
+                // Reset scroll flag after search
+                setTimeout(() => {
+                    window.scrolledToFirst = false;
+                }, 1000);
+            });
+        }
+        
+        // Set up matching exercise
+        function setupMatching() {
+            const englishItems = document.querySelectorAll('#englishColumn .matching-item');
+            const arabicItems = document.querySelectorAll('#arabicColumn .matching-item');
+            
+            englishItems.forEach(item => {
+                item.draggable = true;
+                
+                item.addEventListener('dragstart', function(e) {
+                    e.dataTransfer.setData('text/plain', this.dataset.match);
+                    this.classList.add('dragging');
+                });
+                
+                item.addEventListener('dragend', function() {
+                    this.classList.remove('dragging');
+                });
+            });
+            
+            arabicItems.forEach(item => {
+                item.addEventListener('dragover', function(e) {
+                    e.preventDefault();
+                });
+                
+                item.addEventListener('drop', function(e) {
+                    e.preventDefault();
+                    const englishMatch = e.dataTransfer.getData('text/plain');
+                    
+                    if (this.dataset.match === englishMatch) {
+                        this.classList.add('matched');
+                        
+                        // Find and mark the English item as matched
+                        const englishItem = document.querySelector(`#englishColumn .matching-item[data-match="${englishMatch}"]`);
+                        englishItem.classList.add('matched');
+                    }
+                });
+            });
+        }
+        
+        // Set up True/False questions
+        function setupTrueFalse() {
+            document.querySelectorAll('.tf-option').forEach(option => {
+                option.addEventListener('click', function() {
+                    const parentQuestion = this.closest('.tf-question');
+                    parentQuestion.querySelectorAll('.tf-option').forEach(opt => {
+                        opt.classList.remove('selected-true', 'selected-false');
+                    });
+                    
+                    if (this.textContent === 'True') {
+                        this.classList.add('selected-true');
+                    } else {
+                        this.classList.add('selected-false');
+                    }
+                });
+            });
+        }
+        
+        // Set up Multiple Choice questions
+        function setupMultipleChoice() {
+            document.querySelectorAll('.mcq-option').forEach(option => {
+                option.addEventListener('click', function() {
+                    const parentQuestion = this.closest('.mcq-question');
+                    parentQuestion.querySelectorAll('.mcq-option').forEach(opt => {
+                        opt.classList.remove('selected');
+                    });
+                    
+                    this.classList.add('selected');
+                });
+            });
+        }
+        
+        // Check Multiple Choice Questions
+        function checkMCQ() {
+            const questions = document.querySelectorAll('.mcq-question');
+            let correctCount = 0;
+            
+            questions.forEach(question => {
+                const options = question.querySelectorAll('.mcq-option');
+                let answered = false;
+                
+                options.forEach(option => {
+                    if (option.classList.contains('selected')) {
+                        answered = true;
+                        if (option.dataset.correct === 'true') {
+                            correctCount++;
+                        } else {
+                            option.classList.add('wrong');
+                            // Highlight correct answer
+                            const correctOption = question.querySelector('.mcq-option[data-correct="true"]');
+                            correctOption.classList.add('selected');
+                        }
+                    }
+                });
+                
+                if (!answered) {
+                    // If no answer selected, show correct answer
+                    const correctOption = question.querySelector('.mcq-option[data-correct="true"]');
+                    correctOption.classList.add('selected');
+                }
+            });
+            
+            return correctCount;
+        }
+        
+        // Check Fill in the Blanks
+        function checkBlanks() {
+            const inputs = document.querySelectorAll('.blank-input');
+            let correctCount = 0;
+            
+            inputs.forEach(input => {
+                const userAnswer = input.value.trim().toLowerCase();
+                const correctAnswer = input.dataset.answer.toLowerCase();
+                
+                if (userAnswer === correctAnswer) {
+                    input.style.borderColor = '#27ae60';
+                    input.style.backgroundColor = '#d4edda';
+                    correctCount++;
+                } else {
+                    input.style.borderColor = '#e74c3c';
+                    input.style.backgroundColor = '#f8d7da';
+                    
+                    // Show correct answer
+                    const correctSpan = document.createElement('span');
+                    correctSpan.style.color = '#27ae60';
+                    correctSpan.style.marginLeft = '10px';
+                    correctSpan.textContent = `Correct: ${input.dataset.answer}`;
+                    
+                    if (!input.nextElementSibling || !input.nextElementSibling.classList.contains('correct-answer')) {
+                        input.parentNode.appendChild(correctSpan);
+                        correctSpan.className = 'correct-answer';
+                    }
+                }
+            });
+            
+            return correctCount;
+        }
+        
+        // Check Matching Exercise
+        function checkMatching() {
+            const englishItems = document.querySelectorAll('#englishColumn .matching-item');
+            const arabicItems = document.querySelectorAll('#arabicColumn .matching-item');
+            let correctCount = 0;
+            
+            // Check each English item
+            englishItems.forEach(item => {
+                const matchId = item.dataset.match;
+                const correspondingArabic = document.querySelector(`#arabicColumn .matching-item[data-match="${matchId}"]`);
+                
+                if (item.classList.contains('matched') && correspondingArabic.classList.contains('matched')) {
+                    correctCount++;
+                }
+            });
+            
+            return correctCount;
+        }
+        
+        // Check True/False Questions
+        function checkTF() {
+            const questions = document.querySelectorAll('.tf-question');
+            let correctCount = 0;
+            
+            questions.forEach(question => {
+                const options = question.querySelectorAll('.tf-option');
+                let answered = false;
+                
+                options.forEach(option => {
+                    if (option.classList.contains('selected-true') || option.classList.contains('selected-false')) {
+                        answered = true;
+                        
+                        if (option.dataset.correct === 'true') {
+                            correctCount++;
+                        } else {
+                            // Highlight correct answer
+                            const correctOption = question.querySelector('.tf-option[data-correct="true"]');
+                            if (correctOption.textContent === 'True') {
+                                correctOption.classList.add('selected-true');
+                            } else {
+                                correctOption.classList.add('selected-false');
+                            }
+                        }
+                    }
+                });
+                
+                if (!answered) {
+                    // If no answer selected, show correct answer
+                    const correctOption = question.querySelector('.tf-option[data-correct="true"]');
+                    if (correctOption.textContent === 'True') {
+                        correctOption.classList.add('selected-true');
+                    } else {
+                        correctOption.classList.add('selected-false');
+                    }
+                }
+            });
+            
+            return correctCount;
+        }
+        
+        // Reset Multiple Choice Questions
+        function resetMCQ() {
+            document.querySelectorAll('.mcq-option').forEach(option => {
+                option.classList.remove('selected', 'wrong');
+            });
+        }
+        
+        // Reset Fill in the Blanks
+        function resetBlanks() {
+            document.querySelectorAll('.blank-input').forEach(input => {
+                input.value = '';
+                input.style.borderColor = '#ddd';
+                input.style.backgroundColor = 'white';
+                
+                // Remove correct answer hints
+                const correctHint = input.parentNode.querySelector('.correct-answer');
+                if (correctHint) {
+                    correctHint.remove();
+                }
+            });
+        }
+        
+        // Reset Matching Exercise
+        function resetMatching() {
+            document.querySelectorAll('.matching-item').forEach(item => {
+                item.classList.remove('matched', 'dragging');
+            });
+        }
+        
+        // Reset True/False Questions
+        function resetTF() {
+            document.querySelectorAll('.tf-option').forEach(option => {
+                option.classList.remove('selected-true', 'selected-false');
+            });
+        }
+        
+        // Show category
+        function showCategory(category) {
+            // Activate the corresponding nav button
+            document.querySelector(`[data-section="${category}"]`).click();
+        }
+        
+        // Update word counts in category cards
+        function updateWordCounts() {
+            const communicationCount = vocabularyData.communication.length;
+            const phrasalCount = vocabularyData.phrasal.length;
+            const emotionsCount = vocabularyData.emotions.length;
+            const idiomsCount = vocabularyData.idioms.length;
+            
+            // Update counts in category cards
+            document.querySelectorAll('.category-count').forEach((card, index) => {
+                const counts = [communicationCount, phrasalCount, emotionsCount, idiomsCount];
+                card.textContent = `${counts[index]} ${counts[index] === 1 ? 'word' : 'words'}`;
+            });
+        }
+        
+        // Load review cards
+        function loadReviewCards() {
+            const reviewContainer = document.getElementById('reviewContainer');
+            reviewContainer.innerHTML = '';
+            flippedCards = 0;
+            
+            // Combine all vocabulary
+            const allVocab = [];
+            Object.keys(vocabularyData).forEach(category => {
+                vocabularyData[category].forEach(item => {
+                    allVocab.push(item);
+                });
+            });
+            
+            // Shuffle and take first 12 items
+            const shuffled = [...allVocab].sort(() => Math.random() - 0.5).slice(0, 12);
+            totalCards = shuffled.length;
+            
+            // Create review cards
+            shuffled.forEach((item, index) => {
+                const card = document.createElement('div');
+                card.className = 'review-card';
+                card.dataset.index = index;
+                
+                // Add card content
+                card.innerHTML = `
+                    <div class="card-front">
+                        <div class="english-word">${item.english}</div>
+                        <div class="word-type">${item.type}</div>
+                        <div style="margin-top: 30px; color: #666; font-style: italic;">
+                            <i class="fas fa-hand-pointer"></i> Click to reveal meaning
+                        </div>
+                        <div class="flip-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                    </div>
+                    <div class="card-back">
+                        <div class="arabic-meaning" style="color: white; text-align: center;">${item.arabic}</div>
+                        <div class="definition" style="color: white; margin: 15px 0; text-align: center;">${item.definition}</div>
+                        <div class="example" style="color: white; background: rgba(255,255,255,0.2); padding: 10px; border-radius: 8px;">
+                            <strong>Example:</strong> ${item.example}
+                        </div>
+                        <div class="flip-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                    </div>
+                `;
+                
+                // Add click event to flip the card
+                card.addEventListener('click', function(e) {
+                    // Avoid clicking on the icon only
+                    if (!e.target.closest('.flip-icon')) {
+                        this.classList.toggle('flipped');
+                        
+                        // Update counter
+                        if (this.classList.contains('flipped')) {
+                            flippedCards++;
+                        } else {
+                            flippedCards--;
+                        }
+                        
+                        updateCardsProgress();
+                    }
+                });
+                
+                // Add click event to the icon
+                const flipIcon = card.querySelector('.flip-icon');
+                flipIcon.addEventListener('click', function(e) {
+                    e.stopPropagation(); // Prevent event on parent card
+                    card.classList.toggle('flipped');
+                    
+                    // Update counter
+                    if (card.classList.contains('flipped')) {
+                        flippedCards++;
+                    } else {
+                        flippedCards--;
+                    }
+                    
+                    updateCardsProgress();
+                });
+                
+                reviewContainer.appendChild(card);
+            });
+            
+            // Update progress indicator
+            updateCardsProgress();
+        }
+        
+        // Update cards progress indicator
+        function updateCardsProgress() {
+            document.getElementById('flippedCount').textContent = flippedCards;
+            document.getElementById('totalCards').textContent = totalCards;
+            
+            // Update progress bar
+            const progressPercent = totalCards > 0 ? (flippedCards / totalCards) * 100 : 0;
+            document.getElementById('progressBar').style.width = `${progressPercent}%`;
+        }
+        
+        // Shuffle review cards
+        function shuffleCards() {
+            loadReviewCards();
+        }
+        
+        // Reset all cards to front
+        function resetAllCards() {
+            const cards = document.querySelectorAll('.review-card');
+            cards.forEach(card => {
+                card.classList.remove('flipped');
+            });
+            
+            flippedCards = 0;
+            updateCardsProgress();
+            
+            // Add visual effect
+            const reviewContainer = document.getElementById('reviewContainer');
+            reviewContainer.style.opacity = '0.7';
+            setTimeout(() => {
+                reviewContainer.style.opacity = '1';
+            }, 300);
+        }
+        
+        // Update progress bar based on completed exercises
+        function updateProgressBar() {
+            // For now, we'll use a simple calculation based on which section is active
+            const sections = ['all-vocab', 'communication', 'phrasal', 'emotions', 'questions', 'categories', 'review'];
+            const currentSection = document.querySelector('.content-section.active').id;
+            const currentIndex = sections.indexOf(currentSection);
+            const progress = ((currentIndex + 1) / sections.length) * 100;
+            
+            document.getElementById('progressBar').style.width = `${progress}%`;
+        }
+        
+        // Check all exercises and show results
+        window.checkAllExercises = function() {
+            const mcqScore = checkMCQ();
+            const blanksScore = checkBlanks();
+            const matchingScore = checkMatching();
+            const tfScore = checkTF();
+            
+            const totalQuestions = 3 + 4 + 4 + 3; // MCQs + Blanks + Matching + T/F
+            const totalScore = mcqScore + blanksScore + matchingScore + tfScore;
+            const percentage = Math.round((totalScore / totalQuestions) * 100);
+            
+            // Update results display
+            document.getElementById('scoreCircle').textContent = `${percentage}%`;
+            document.getElementById('scoreCircle').style.setProperty('--score-percent', `${percentage}%`);
+            document.getElementById('scoreText').textContent = totalScore;
+            document.getElementById('totalQuestions').textContent = totalQuestions;
+            
+            // Show detailed results
+            const detailedResults = document.getElementById('detailedResults');
+            detailedResults.innerHTML = `
+                <div style="margin-top: 20px;">
+                    <h4>Detailed Results:</h4>
+                    <p>Multiple Choice: ${mcqScore}/3</p>
+                    <p>Fill in the Blanks: ${blanksScore}/4</p>
+                    <p>Matching: ${matchingScore}/4</p>
+                    <p>True/False: ${tfScore}/3</p>
+                </div>
+            `;
+            
+            // Show results container
+            document.getElementById('resultsContainer').style.display = 'block';
+            
+            // Scroll to results
+            document.getElementById('resultsContainer').scrollIntoView({ behavior: 'smooth' });
+        };
+        
+        // Reset all exercises
+        window.resetAllExercises = function() {
+            resetMCQ();
+            resetBlanks();
+            resetMatching();
+            resetTF();
+            document.getElementById('resultsContainer').style.display = 'none';
+        };
+        
+        // Make functions available globally for buttons
+        window.checkMCQ = checkMCQ;
+        window.checkBlanks = checkBlanks;
+        window.checkMatching = checkMatching;
+        window.checkTF = checkTF;
+        window.resetMCQ = resetMCQ;
+        window.resetBlanks = resetBlanks;
+        window.resetMatching = resetMatching;
+        window.resetTF = resetTF;
+    </script>
+</body>
+</html>
